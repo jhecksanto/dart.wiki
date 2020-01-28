@@ -39,4 +39,6 @@ false && false - false;
   print("COMPLEXO: $complexo");
 ***
 ## INVERSOR
-print(!false);
+print(!false); 
+
+//True vira False
