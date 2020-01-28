@@ -32,3 +32,8 @@ false && false - false;
 
 ***
 
+## COMPARADOR COMPLEXO
+
+  bool complexo = (10 > 20) && ((30 < 20) || testAnd);  
+  
+  print("COMPLEXO: $complexo");
