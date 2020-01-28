@@ -24,7 +24,7 @@ false && false - false;
 
  bool testAnd = (true && false); 
 
- print(testAnd);
+ print("AND: $testAnd");
 
 ***
 
