@@ -14,9 +14,15 @@ print("OR: $testeOr");
 
 ***
 OPERADOR "AND"
-true or true - true;
-true or false - false;
-false or true - false;
-false or false - false;
+true && true - true;
 
+true && false - false;
+
+false && true - false;
+
+false && false - false;
+ bool testAnd = (true && false);  
+ print(testAnd);
+
+***
 
