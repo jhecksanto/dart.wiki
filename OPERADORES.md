@@ -13,7 +13,7 @@ bool testeOr = (true || false);
 print("OR: $testeOr");
 
 ***
-OPERADOR "AND"
+## OPERADOR "AND"
 true && true - true;
 
 true && false - false;
@@ -21,7 +21,9 @@ true && false - false;
 false && true - false;
 
 false && false - false;
- bool testAnd = (true && false);  
+
+ bool testAnd = (true && false); 
+
  print(testAnd);
 
 ***
