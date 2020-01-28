@@ -22,9 +22,13 @@ false && true - false;
 
 false && false - false;
 
- bool testAnd = (true && false); 
-
- print("AND: $testAnd");
+  bool testAnd = (true && true);  
+  
+  bool testAnd2 = (true && false); 
+  
+  print("AND: $testAnd");
+  
+  print("AND2: $testAnd2");
 
 ***
 
