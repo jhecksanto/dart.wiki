@@ -10,13 +10,13 @@ double nota = 4.0;
 
 ***
 
-  double nota = 4.99;  
-
-  if(nota > 5.0) {   // se a nota for maior que 5....
+double nota = 8.0;
+  
+  if(nota < 5.0) {    // se a nota for menor que 5....
+   print("Não Aprovado!"); // ....imprimir Não Aprovado. 
     
-    print("Aprovado. Parabéns!!!"); // ....imprimir Aprovado. Parabéns!!!
-    
-  } else {
-    print("Não Aprovado!");
+   } else if (nota == 10.0) {  // se a nota for = 10....
+   print("Sucesso Total!");    // ....imprimir Sucesso total. 
+   } else {
+    print("Aprovado. Parabéns!!!"); // se não for < 5 imprimir Aprovado Parabéns.
   }
- 
