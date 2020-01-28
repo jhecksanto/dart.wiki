@@ -37,3 +37,6 @@ false && false - false;
   bool complexo = (10 > 20) && ((30 < 20) || testAnd);  
   
   print("COMPLEXO: $complexo");
+***
+## INVERSOR
+print(!false);
