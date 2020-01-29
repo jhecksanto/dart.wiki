@@ -23,4 +23,6 @@ double nota = 8.0;
 
   } else {
     print("Aprovado. Parabéns!!!"); // se não for < 5 imprimir Aprovado Parabéns.
+  // "if" e "else" só podemos colocar 1 de cada, porém "elese if" podemos colocar quantos forem necessários.
+
   }
