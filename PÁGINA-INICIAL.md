@@ -7,3 +7,5 @@
 [CONDICIONAIS](https://github.com/jhecksanto/dart/wiki/CONDICIONAIS)
 
 [DECISÕES LIITADAS](https://github.com/jhecksanto/dart/wiki/DECIS%C3%95ES-LIMITADAS)
+
+[REPETIDORES](https://github.com/jhecksanto/dart/wiki/REPETIDORES)
