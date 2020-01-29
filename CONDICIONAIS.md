@@ -25,4 +25,15 @@ double nota = 8.0;
     print("Aprovado. Parabéns!!!"); // se não for < 5 imprimir Aprovado Parabéns.
   // "if" e "else" só podemos colocar 1 de cada, porém "elese if" podemos colocar quantos forem necessários.
 
-  }
+***
+bool aprovado = true;   //define se é falso ou verdadeiro.
+  String info;  
+ 
+  // if(aprovado){
+  //info = "Aprovado!!!";
+    
+  //  }else {
+  //   info = "Reprovado!!!";    
+  
+  info = aprovado ? "Aprovado!" : "Reprovado..."; // se for true informa a primeira "Aprovado" e se for false informa a segunda "Reprovado...".
+  print(info);
