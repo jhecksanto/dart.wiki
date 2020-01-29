@@ -38,7 +38,8 @@ false && false - false;
   
   print("COMPLEXO: $complexo");
 ***
-## INVERSOR
+## OPERADOR "NOT"
+Simplesmente inverte o resultado (Adicionar "!")
 print(!false); 
 
 //True vira False
