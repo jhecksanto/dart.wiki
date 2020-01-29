@@ -5,3 +5,5 @@
 [OPERADORES](https://github.com/jhecksanto/dart/wiki/OPERADORES)
 
 [CONDICIONAIS](https://github.com/jhecksanto/dart/wiki/CONDICIONAIS)
+
+[DECISÕES LIITADAS](https://github.com/jhecksanto/dart/wiki/DECIS%C3%95ES-LIMITADAS)
